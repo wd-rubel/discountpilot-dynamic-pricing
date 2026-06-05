@@ -1,0 +1,185 @@
+/**
+ * 05. Widget
+ */
+.control-section{
+
+  .dspilot-field{
+    padding: 0;
+
+    .dspilot-title{
+      float: none;
+      width: 100%;
+      margin-bottom: 6px;
+
+      h4{
+        display: block;
+        font-size: 13px;
+        line-height: 1;
+        font-weight: 600;
+        color: inherit;
+      }
+    }
+
+    .dspilot-fieldset{
+      float: none;
+      width: 100%;
+    }
+  }
+
+  .dspilot-help{
+    top: -5px;
+    right: -5px;
+  }
+
+  .dspilot-field-select select{
+    width: 100%;
+  }
+
+  .dspilot-field-heading{
+    color: inherit;
+    font-size: 14px;
+    line-height: 1em;
+    margin-right: -15px;
+    margin-left: -15px;
+    padding: 15px;
+  }
+
+  .dspilot-field-subheading{
+    color: inherit;
+    font-size: 11px;
+    margin-right: -15px;
+    margin-left: -15px;
+    padding: 10px 15px;
+  }
+
+  .dspilot-subtitle-text{
+    margin-top: 4px;
+    font-size: 12px;
+  }
+
+  .dspilot-field-submessage .dspilot-submessage{
+    margin-right: -15px;
+    margin-left: -15px;
+    padding: 15px;
+  }
+
+  .dspilot-fieldset{
+
+    .dspilot-field-submessage .dspilot-submessage,
+    .dspilot-field-heading,
+    .dspilot-field-subheading{
+      margin-left: 0;
+      margin-right: 0;
+    }
+  }
+
+  .dspilot-field-date,
+  .dspilot-field-datetime{
+
+    label{
+      display: block;
+    }
+
+    .dspilot--to{
+      margin-top: 4px;
+      margin-left: 0;
+    }
+  }
+
+  .dspilot-field-sorter{
+
+    ul li{
+      padding: 5px;
+    }
+
+    .dspilot-modules{
+      float: none;
+      width: 100%;
+    }
+
+    .dspilot-modules:first-child{
+      padding-right: 0;
+      padding-bottom: 15px;
+    }
+  }
+
+  .dspilot-field-background{
+
+    .dspilot--background-attributes{
+      flex-direction: column;
+    }
+  }
+
+  .dspilot-field-spacing{
+    input{
+      width: 90px;
+    }
+  }
+
+  .dspilot-field-border{
+
+    .dspilot--input{
+      flex: 1 50%;
+    }
+
+    input,
+    select{
+      width: 100%;
+    }
+  }
+
+  .dspilot-field-spinner{
+    input{
+      width: 50px;
+    }
+  }
+
+  .dspilot-field-number{
+
+    .dspilot--wrap{
+      width: 100%;
+    }
+  }
+
+  .dspilot-field-backup{
+
+    .dspilot-export-data{
+      display: none;
+    }
+  }
+
+  .dspilot-field-fieldset{
+
+    .dspilot-fieldset-content{
+      border-color: #e5e5e5;
+    }
+  }
+
+  .dspilot-tabbed-content,
+  .dspilot-sortable-content,
+  .dspilot-repeater-content,
+  .dspilot-fieldset-content,
+  .dspilot-cloneable-content,
+  .dspilot-accordion-content{
+
+    > .dspilot-field{
+      padding: 10px;
+
+      .dspilot-title{
+        margin-bottom: 5px;
+      }
+
+      h4{
+        font-size: 12px;
+      }
+    }
+  }
+
+  .dspilot-depend-hidden.dspilot-depend-on{
+    display: none !important;
+  }
+
+  .dspilot-depend-visible.dspilot-depend-on{
+    border-top: 0 !important;
+  }
+}

@@ -1,0 +1,67 @@
+/**
+ * 04. Widget
+ */
+.dspilot-widgets{
+
+  > .dspilot-field{
+    position: relative;
+    top: -1px;
+    margin-left: -15px;
+    margin-right: -15px;
+    padding: 12px 15px;
+
+    .dspilot-title{
+      float: none;
+      width: 100%;
+      margin-bottom: 5px;
+    }
+
+    .dspilot-fieldset{
+      float: none;
+      width: 100%;
+    }
+  }
+
+  .dspilot-field-text input{
+    width: 100%;
+  }
+
+  .dspilot-field-notice .dspilot-notice{
+    padding: 15px;
+  }
+}
+
+.control-section{
+
+  .dspilot-widgets{
+
+    > .dspilot-field{
+      margin-left: -10px;
+      margin-right: -10px;
+      padding: 10px 12px;
+    }
+  }
+}
+
+.wp-block{
+
+  .dspilot-widgets{
+    font-size: 13px;
+
+    > .dspilot-field{
+      margin-left: -10px;
+      margin-right: -10px;
+
+      .button-primary{
+        color: #fff;
+      }
+
+      > .dspilot-title{
+
+        > h4{
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}

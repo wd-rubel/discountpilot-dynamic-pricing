@@ -1,0 +1,157 @@
+/**
+ * 12. Responsive
+ */
+@media only screen and (max-width:1200px){
+
+  .dspilot-metabox{
+
+    .dspilot-field{
+
+      .dspilot-title{
+        float: none;
+        width: 100%;
+        margin-bottom: 10px;
+      }
+
+      .dspilot-fieldset{
+        float: none;
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width:782px){
+
+  .dspilot-header-inner{
+    text-align: center;
+
+    h1{
+      width: 100%;
+      margin-bottom: 10px;
+    }
+  }
+
+  .dspilot-form-result{
+    float: none;
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .dspilot-search,
+  .dspilot-header-right,
+  .dspilot-header-left{
+    width: 100%;
+  }
+
+  .dspilot-search{
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .dspilot-footer{
+    text-align: center;
+  }
+
+  .dspilot-buttons{
+    float: none;
+  }
+
+  .dspilot-copyright{
+    float: none;
+    margin-top: 10px;
+  }
+
+  .dspilot-nav,
+  .dspilot-expand-all,
+  .dspilot-reset-section,
+  .dspilot-nav-background{
+    display: none !important;
+  }
+
+  .dspilot-nav-normal + .dspilot-content{
+    margin-left: 0;
+  }
+
+  .dspilot-section-title,
+  .dspilot-section{
+    display: block !important;
+  }
+
+  .dspilot-field{
+
+    .dspilot-title{
+      float: none;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+
+    .dspilot-fieldset{
+      float: none;
+      width: 100%;
+    }
+  }
+
+  .dspilot-field-color{
+
+    .button.wp-picker-clear{
+      padding: 0 8px;
+      line-height: 2.14285714;
+      min-height: 32px;
+    }
+  }
+
+  .dspilot-profile-options,
+  .dspilot-taxonomy-edit-fields{
+
+    > .dspilot-field{
+
+      > .dspilot-title{
+        float: none;
+        width: 100%;
+        margin-bottom: 10px;
+      }
+
+      > .dspilot-fieldset{
+        float: none;
+        width: 100%;
+      }
+    }
+  }
+
+  .dspilot-nav-menu-options{
+
+    > .dspilot-fields{
+      margin-left: -10px;
+      margin-right: -10px;
+
+      > .dspilot-field{
+        padding: 10px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 782px) {
+
+  .dspilot-modal{
+
+    .dspilot-modal-inner{
+      width: 90%;
+    }
+  }
+}
+
+@media only screen and (max-height: 750px) {
+
+  .dspilot-modal{
+
+    .dspilot-modal-inner{
+      height: auto;
+    }
+
+    .dspilot-modal-content{
+      height: calc(100vh - 200px);
+    }
+  }
+}

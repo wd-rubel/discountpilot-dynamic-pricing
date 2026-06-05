@@ -1,0 +1,21 @@
+.discountpilot-dynamic-pricing-table-container {
+  margin-top: 20px;
+  display: block; // Default show
+  & ~ .discountpilot-dynamic-pricing-table-container {
+    display: none; // Hide siblings that follow
+  }
+  .discountpilot-dynamic-pricing-table-caption {
+    margin-top:20px;
+    margin-bottom: 0;
+  }
+  .bulk-discount-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    text-align: center;
+    th {
+      border: 1px solid #ddd;
+      padding: 8px;
+    }
+  }
+}
